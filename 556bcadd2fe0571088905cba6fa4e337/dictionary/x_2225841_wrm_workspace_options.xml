@@ -16,8 +16,8 @@
         <element label="Image" max_length="40" name="image" type="user_image"/>
         <element choice="1" label="Status" max_length="40" name="status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Under Maintenance" sequence="0" value="Under Maintenance"/>
                 <element inactive_on_update="false" label="Under maintenance" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="Undergoing approval" value="undergoing_approval"/>
                 <element inactive_on_update="false" label="Decommissioned" sequence="3" value="4"/>
                 <element inactive_on_update="false" label="Unavailable" sequence="1" value="2"/>
                 <element inactive_on_update="false" label="Available" sequence="0" value="1"/>
