@@ -24,6 +24,7 @@
         <scope>x_2225841_wrm</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>A centralized ServiceNow application that simplifies workplace space reservations for hybrid employees. Employees can easily book hot desks, focus rooms, and collaboration spaces in advance through a single platform. The application automates request submission, approval workflows, and reservation tracking, providing real-time availability and visibility while eliminating manual coordination, double bookings, and scheduling conflicts.</short_description>
+        <sn_managed>false</sn_managed>
         <source>x_2225841_wrm</source>
         <store_correlation_id/>
         <store_url/>
