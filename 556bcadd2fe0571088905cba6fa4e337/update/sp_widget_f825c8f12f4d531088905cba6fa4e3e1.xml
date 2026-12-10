@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.wrm-portal-container {&#13;
+  padding: 20px 0;&#13;
+}&#13;
+.wrm-header {&#13;
+  display: flex;&#13;
+  justify-content: space-between;&#13;
+  align-items: center;&#13;
+  margin-bottom: 24px;&#13;
+  flex-wrap: wrap;&#13;
+  gap: 12px;&#13;
+}&#13;
+.wrm-card {&#13;
+  border-radius: 6px;&#13;
+  overflow: hidden;&#13;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);&#13;
+  margin-bottom: 24px;&#13;
+}&#13;
+.wrm-img-wrapper {&#13;
+  position: relative;&#13;
+  height: 180px;&#13;
+  background-color: #f4f6f8;&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  justify-content: center;&#13;
+}&#13;
+.wrm-img {&#13;
+  width: 100%;&#13;
+  height: 100%;&#13;
+  object-fit: cover;&#13;
+}&#13;
+.wrm-status-badge {&#13;
+  position: absolute;&#13;
+  top: 10px;&#13;
+  right: 10px;&#13;
+  text-transform: capitalize;&#13;
+}&#13;
+.wrm-title {&#13;
+  margin-top: 0;&#13;
+  font-weight: 600;&#13;
+}&#13;
+.wrm-meta li {&#13;
+  margin-bottom: 4px;&#13;
+  font-size: 13px;&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>wrm-available-workspaces</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>WRM Available Workspaces</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  var WORKSPACE_OPTIONS_TABLE = 'x_2225841_wrm_workspace_options'; // Replace with exact table name
+  var CATALOG_ITEM_NAME = 'Workspace Reservation Request';
+
+  // 1. Lookup the Request Workspace Reservation catalog item sys_id
+  var catGr = new GlideRecord('sc_cat_item');
+  catGr.addQuery('name', CATALOG_ITEM_NAME);
+  catGr.addQuery('active', true);
+  catGr.setLimit(1);
+  catGr.query();
+  data.catalogItemSysId = catGr.next() ? catGr.getUniqueValue() : '';
+
+  // 2. Query available workspaces
+  data.workspaces = [];
+  var gr = new GlideRecord(WORKSPACE_OPTIONS_TABLE);
+  gr.addQuery('status', '1');
+  gr.orderBy('workspace_name');
+  gr.query();
+
+  while (gr.next()) {
+    var imgDisplay = gr.getDisplayValue('image'); // Adjust field name if your image column differs (e.g., u_image)
+    data.workspaces.push({
+      sys_id: gr.getUniqueValue(),
+      workspace_name: gr.getDisplayValue('workspace_name'),
+      workspace_type: gr.getDisplayValue('workspace_type'),
+      location: gr.getDisplayValue('location'),
+      status: gr.getDisplayValue('status'),
+      max_occupancy: gr.getDisplayValue('max_occupancy'),
+      image: imgDisplay ? imgDisplay : ''
+    });
+  }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:24:20</sys_created_on>
+        <sys_id>f825c8f12f4d531088905cba6fa4e3e1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>WRM Available Workspaces</sys_name>
+        <sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
+        <sys_update_name>sp_widget_f825c8f12f4d531088905cba6fa4e3e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 13:18:00</sys_updated_on>
+        <template><![CDATA[<div class="wrm-portal-container">
+  <div class="wrm-header">
+    <div>
+      <h2>Available Workspaces</h2>
+      <p class="text-muted">Browse available spaces and submit a reservation request.</p>
+    </div>
+    <a ng-href="?id=sc_cat_item&sys_id={{data.catalogItemSysId}}" class="btn btn-primary">
+      Request Workspace Reservation
+    </a>
+  </div>
+
+  <div class="alert alert-info" ng-if="data.workspaces.length === 0">
+    No workspaces are currently marked as available.
+  </div>
+
+  <div class="row wrm-grid">
+    <div class="col-sm-6 col-md-4" ng-repeat="ws in data.workspaces">
+      <div class="panel panel-default wrm-card">
+        <div class="wrm-img-wrapper">
+          <img ng-if="ws.image" ng-src="{{ws.image}}" alt="{{ws.workspace_name}}" class="wrm-img" />
+          <div ng-if="!ws.image" class="wrm-img-placeholder">
+            <i class="fa fa-building-o fa-3x text-muted"></i>
+          </div>
+          <span class="label label-success wrm-status-badge">{{ws.status}}</span>
+        </div>
+
+        <div class="panel-body">
+          <h4 class="wrm-title">{{ws.workspace_name}}</h4>
+          <ul class="list-unstyled wrm-meta">
+            <li><strong>Type:</strong> {{ws.workspace_type}}</li>
+            <li><strong>Location:</strong> {{ws.location}}</li>
+            <li><strong>Max Occupancy:</strong> {{ws.max_occupancy}}</li>
+          </ul>
+          <a ng-href="?id=sc_cat_item&sys_id={{data.catalogItemSysId}}&workspace_id={{ws.sys_id}}"
+             class="btn btn-default btn-block">
+            Reserve This Space
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

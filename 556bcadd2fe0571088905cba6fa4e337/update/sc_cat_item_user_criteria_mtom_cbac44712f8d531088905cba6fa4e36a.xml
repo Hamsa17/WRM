@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Workspace Reservation Request">4e0f443e2fa0135088905cba6fa4e322</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:50:57</sys_created_on>
+        <sys_id>cbac44712f8d531088905cba6fa4e36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Reservation Request.WRM Users</sys_name>
+        <sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_cbac44712f8d531088905cba6fa4e36a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:50:57</sys_updated_on>
+        <user_criteria display_value="WRM Users">da1c04312f8d531088905cba6fa4e3f8</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+</record_update>

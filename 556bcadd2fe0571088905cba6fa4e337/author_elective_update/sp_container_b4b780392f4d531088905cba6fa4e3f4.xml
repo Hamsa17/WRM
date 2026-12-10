@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <aria_label/>
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Workspace Reservations Home - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="wrm_home">1a44c0b12f4d531088905cba6fa4e3ef</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:29:14</sys_created_on>
+        <sys_id>b4b780392f4d531088905cba6fa4e3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Reservations Home - Container 2</sys_name>
+        <sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
+        <sys_update_name>sp_container_b4b780392f4d531088905cba6fa4e3f4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:29:14</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WRM">556bcadd2fe0571088905cba6fa4e337</application>
+        <file_path/>
+        <instance_id>6edb5a84fb8a47d00c92f633beefdcb9</instance_id>
+        <instance_name>dev427914</instance_name>
+        <name>sp_container_b4b780392f4d531088905cba6fa4e3f4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Workspace Reservations Home - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="wrm_home">1a44c0b12f4d531088905cba6fa4e3ef</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-09 13:29:14</sys_created_on><sys_id>b4b780392f4d531088905cba6fa4e3f4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Workspace Reservations Home - Container 2</sys_name><sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package><sys_policy/><sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope><sys_update_name>sp_container_b4b780392f4d531088905cba6fa4e3f4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-09 13:29:14</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>-464860877</payload_hash>
+        <record_name>Workspace Reservations Home - Container 2</record_name>
+        <reverted_from/>
+        <source>5d43c4312f4d531088905cba6fa4e333</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:29:14</sys_created_on>
+        <sys_id>38b704392f4d531088905cba6fa4e379</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a25afe73980000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:29:14</sys_updated_on>
+        <type>Container</type>
+        <update_guid>f4b70439044d53108c010f557cd5c778</update_guid>
+        <update_guid_history>f4b70439044d53108c010f557cd5c778:-464860877</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Workspace Reservations Home - Container 2">1fb780bd2f0d531088905cba6fa4e3ea</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 13:29:25</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>57d28b45be194630a3b52b9a4084f190</sys_id>
+        <sys_metadata>b4b780392f4d531088905cba6fa4e3f4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Reservations Home - Container 2</sys_name>
+        <sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
+        <sys_scope_delete display_value="">b0fdb0f90b1746b4b3ed14a966774384</sys_scope_delete>
+        <sys_update_name>sp_container_b4b780392f4d531088905cba6fa4e3f4</sys_update_name>
+        <sys_update_version display_value="sp_container_b4b780392f4d531088905cba6fa4e3f4">38b704392f4d531088905cba6fa4e379</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:29:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
