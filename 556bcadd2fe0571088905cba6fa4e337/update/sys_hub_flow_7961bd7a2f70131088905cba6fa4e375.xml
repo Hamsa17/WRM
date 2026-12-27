@@ -37,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7961bd7a2f70131088905cba6fa4e375</sys_id>
-        <sys_mod_count>45</sys_mod_count>
+        <sys_mod_count>47</sys_mod_count>
         <sys_name>Workspace Reservation</sys_name>
         <sys_overrides/>
         <sys_package display_value="WRM" source="x_2225841_wrm">556bcadd2fe0571088905cba6fa4e337</sys_package>
@@ -45,11 +45,11 @@
         <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
         <sys_update_name>sys_hub_flow_7961bd7a2f70131088905cba6fa4e375</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-01 13:58:56</sys_updated_on>
+        <sys_updated_on>2026-12-23 05:56:08</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>96c1c70f2f34131088905cba6fa4e35e</version_record>
+        <version_record>f4462a0e2f559f1088905cba6fa4e3fb</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=7961bd7a2f70131088905cba6fa4e375"/>
     <sys_variable_value action="delete_multiple" query="document_key=7961bd7a2f70131088905cba6fa4e375"/>
@@ -65,11 +65,11 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>6bf6f1362fb0131088905cba6fa4e37b</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-01 13:58:56</sys_updated_on>
+        <sys_updated_on>2026-12-23 05:56:08</sys_updated_on>
         <trigger_definition/>
     </sys_flow_catalog_trigger>
     <sys_trigger_runner_mapping action="delete_multiple" query="identifier=7961bd7a2f70131088905cba6fa4e375"/>
@@ -418,13 +418,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-30 13:42:57</sys_created_on>
         <sys_id>758479fe2f70131088905cba6fa4e3bc</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="WRM">556bcadd2fe0571088905cba6fa4e337</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-01 14:01:42</sys_updated_on>
+        <sys_updated_on>2026-12-25 14:52:35</sys_updated_on>
         <ui_id>5cfd1889-7dad-4fc5-a4df-7bf0ee47461f</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/9WW227bOBCGX8XQtemlREqicrdoEWCB3Q2QpO1FUQgjapgQ1akUlcMaefelDraVJk6ThZN2bwx4SM788w8/UJ/Xns69I4+ziKpcRYGKqc98KkRCQ5lBpIAjo8JbehWU6HYabNFcYZ6q2rjoFRRdH16vaSZFEEVAIhUA4SyLCAjOCKVBxqQvQ8rpan767s6dz3XbFHD7cUrjIvJSF7nByjv6/GXpNWBcXYvGO1p/t/Rc4QVkWLitp1PtxfGg/PF+7G0zRhW6QhKn0J/bHLt4bfJelr/08MZilaPTo6BocemVUOVga3O7jRiE/KQqdoFLXdmx4RJuWv2Pq8qC5azwkdfetmnn1HmzcDoZ5pY/jEvqPVg4s6aTtjNbD2stsR19ylFBV9h389i44aSxuq7GIxay4ruisi66svp79MnbJprNym1Mc2z65vtuptbU2WV9vXXqWFeDT9NiUUsoZlsRjLw81lj00xxmsvTAWqOzzvZq116nzx8OZQw+NhYssHRq0hKaRlcXaWPqKz0ocA2Vq4vC/Vmpor52ylt9Ua1A9i6s3MBgdezi74fwRzC6t+Qvl2Zwo9MfKv2twz96oQxFSCFQBHz3w2WYEwD0SSgS8AWPJcSZd7fs3XxXQNvuTHRNpN+63oLR0sm8dJxDf0Qa3djfnagrnHy6W06Yyidvux/srvV1bb62DQyOvJDR1jkobbrNcBBOn6F8w+mnmfRHunk5ocGrEXqTBkEQCu6n16bcOZbWA1jtHnC3DS5OtvsOTPGPhb093DsV/xvME0EpFZFPRIgx4X4uSMZ9TpIoU5grlvvAXgFz8TQs2Q6M1oKxqesJU6vL/wL7/QQHYf0Z8jesn/XlF+7u4+J81L+3sYn7YbAPFjY3pM/025Rpop8djH5O79O/B+/D0/w2uO7B8aHh96GcW/4mUPoYxSIDIJBRRniU+SSJRUiQi5hDlCUSgtd4e+OnbnUwe3utAfkVTWpQujt4j8mYKZAAjCQslu67gSsikGUkDsNERmHIA5+txnOHeXZ/LHqD4vmoenG6Ub2vm5c/wPyNHuDxWx76K5VOsvcwerrbuTjf7nzVR/hxcT/hG7srs6H0r//8Ch5gjhwJZqx/fkNFktwXJJaUxRBECQVxQNK//AuGyt66Dg8AAA==</values>
+        <values>H4sIAAAAAAAA/9WW227bOBCGX8XQtemlREqicrdoEWCB3Q2QpO1FUQgjapgQ1akUlcMaefelDraVJk6ThZN2bwx4SM788w8/UJ/Xns69I4+ziKpcRYGKqc98KkRCQ5lBpIAjo8JbehWU6HYabNFcYZ6q2rjoFRRdH16vaSZFEEVAIhUA4SyLCAjOCKVBxqQvQ8rpan767s6dz3XbFHD7cUrjIvJSF7nByjv6/GXpNWBcXYvGO1p/t/Rc4QVkWLitp1PtxfGg/PF+7G0zRhW6QhKn0J/bHLt4bfJelr/08MZilaPTo6BocemVUOVga3O7jRiE/KQqdoFLXdmx4RJuWv2Pq8qC5azwkdfetmnn1HmzcDoZ5pY/jEvqPVg4s6aTtjNbD2stsR19ylFBV9h389i44aSxuq7GIxay4ruisi66svp79MnbJprNym1Mc2z65vtuptbU2WV9vXXqWFeDT9NiUUsoZlsRjLw81lj00xxmsvTAWqOzzvZq116nzx8OZQw+NhYssHRq0hKaRlcXaWPqKz0ocA2Vq4vC/Vmpor52ylt9Ua1A9i6s3MBgdezi74fwRzC6t+Qvl2Zwo9MfKv2twz96oQxFSCFQBHz3w2WYEwD0SSgS8AWPJcSZd7fs3XxXQNvuTHRNpN+63oLR0sm8dJxDf0Qa3djfnagrnHy6W06Yyidvux/srvV1bb62DQyOvJDR1jkobbrNcBBOn6F8w+mnmfRHunk5ocGrEXqTBkEQCu6n16bcOZbWA1jtHnC3DS5OtvsOTPGPhb093DsV/xvME0EpFZFPRIgx4X4uSMZ9TpIoU5grlvvAXgFz8TQs2Q6M1oKxqesJU6vL/wL7/QQHYf0Z8jesn/XlF+7u4+J81L+3sYn7YbAPFjY3pM/025Rpop8djH5O79O/B+/D0/w2uO7B8aHh96GcW/4mUPoYxSIDIJBRRniU+SSJRUiQi5hDlCUSgtd4e+OnbnUwe3utAfkVTWpQujt4j8mYKZAAjCQslu67gSsikGUkDsNERmHIA5+txnOHeXZ/LHqD4vmoenG6Ub2vm5c/wPxpBB0nB3l/x0956G9UOqneg+jpbufifLvzVd/gx8X9hE/srsyG0r/+6yt4gDlyJJix/vUNFUlyX5BYUhZDECUUxAFB//IvzaDVfg0PAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=758479fe2f70131088905cba6fa4e3bc"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -1304,7 +1304,7 @@
     <sys_hub_flow action="UPDATE">
         <sys_id>7961bd7a2f70131088905cba6fa4e375</sys_id>
         <latest_snapshot>8bf6b1362fb0131088905cba6fa4e3b2</latest_snapshot>
-        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
+        <compiler_build>glide-australia-02-11-2026__patch7w47-11-13-2026_11-18-2026_1917.zip</compiler_build>
         <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=7961bd7a2f70131088905cba6fa4e375^sys_idNOT INebf6f1362fb0131088905cba6fa4e37c"/>
@@ -1312,7 +1312,7 @@
         <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"ebf6f1362fb0131088905cba6fa4e37c","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>7961bd7a2f70131088905cba6fa4e375</plan_id>
-        <snapshot>0a624f4f2f34131088905cba6fa4e311</snapshot>
+        <snapshot>5134b6ba2fd9d35088905cba6fa4e3a6</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-30 13:53:44</sys_created_on>
         <sys_domain>global</sys_domain>
